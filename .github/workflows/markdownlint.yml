@@ -1,0 +1,20 @@
+name: Markdown Linting
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  markdownlint:
+    name: Check Markdown files
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Run Markdown Linter
+        uses: DavidAnson/markdownlint-cli2-action@v25
+        with:
+          config: .markdownlint.json
+          globs: '**/*.md'
