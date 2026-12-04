@@ -38,7 +38,7 @@ The request uses Postman environment variables for the city, units, and API key.
 
 ---
 
-# Test Cases
+## Test Cases
 
 ## TC01A — Postman Environment Configuration
 
