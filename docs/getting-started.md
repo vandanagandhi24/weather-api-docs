@@ -31,7 +31,7 @@ The OpenWeatherMap API uses **API key authentication**.
 
 Include your API key in the `appid` query parameter with every request.
 
-**Example**
+### Example
 
 ```text
 appid=API_KEY
@@ -40,6 +40,7 @@ appid=API_KEY
 > **Note:** Never expose your actual API key in public repositories. Always use `API_KEY` as a placeholder in documentation.
 
 For more information, see the [Authentication](authentication.md) guide.
+
 ---
 
 ## First API Request
@@ -59,7 +60,7 @@ GET https://api.openweathermap.org/data/2.5/weather?q=London&units=metric&appid=
 ## Query Parameters
 
 | Parameter | Required | Description | Example |
-|-----------|----------|-------------|---------|
+| --------- | -------- | ----------- | ------- |
 | `q` | Yes | Name of the city for which weather information is required. | `London` |
 | `units` | No | Specifies the unit system for temperature values. | `metric` |
 | `appid` | Yes | API key used to authenticate the request. | `API_KEY` |
