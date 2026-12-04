@@ -33,7 +33,7 @@ GET https://api.openweathermap.org/data/2.5/weather?q=London&units=metric&appid=
 ### Temperature Units
 
 | Value | Units |
-|-------|-------|
+| ----- | ----- |
 | `standard` | Kelvin |
 | `metric` | Celsius |
 | `imperial` | Fahrenheit |
@@ -42,10 +42,10 @@ GET https://api.openweathermap.org/data/2.5/weather?q=London&units=metric&appid=
 
 The following example retrieves the current weather information for London in metric units.
 
-
 ```http
 GET https://api.openweathermap.org/data/2.5/weather?q=London&units=metric&appid=API_KEY
 ```
+
 The following example retrieves the current weather information for London in Fahrenheit.
 
 ```http
@@ -111,7 +111,7 @@ The following example shows a successful response returned by the Current Weathe
 The following table describes the most commonly used fields returned in the response.
 
 | Field | Type | Description | Example |
-|-------|------|-------------|---------|
+| ----- | ---- | ----------- | -------- 
 | `coord.lon` | number | Longitude of the requested location. | `-0.1257` |
 | `coord.lat` | number | Latitude of the requested location. | `51.5085` |
 | `weather.id` | integer | Weather condition identifier. | `802` |
@@ -147,7 +147,7 @@ The following table describes the most commonly used fields returned in the resp
 The API returns standard HTTP status codes to indicate the success or failure of a request.
 
 | Status Code | Description |
-|-------------|-------------|
+| ----------- | ----------- |
 | `400 Bad Request` | Invalid or missing request parameters. |
 | `401 Unauthorized` | Missing or invalid API key. |
 | `404 Not Found` | Requested location was not found. |
@@ -188,7 +188,7 @@ This response is returned when the specified city or location cannot be found.
 ## Status Codes
 
 | Status Code | Description |
-|-------------|-------------|
+| ----------- | ----------- |
 | `200 OK` | The request was processed successfully. |
 | `400 Bad Request` | The request contains invalid or missing parameters. |
 | `401 Unauthorized` | Authentication failed because the API key is missing or invalid. |
